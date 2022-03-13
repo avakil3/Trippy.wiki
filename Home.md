@@ -13,7 +13,14 @@ Users can also create custom lists. They can add images to their custom list by 
 
 
 ## Technologies and Technical Challenges
-* MERN Stack
+MERN Stack
+* Frontend: React, Redux, and Node.js
+* Backend: MongoDB / Express 
+
+Technical challenges:
+* Reading data from MongoDB database and organizing for display
+* Fetching data to build a popup modal for each pinned image
+* Implementing the custom liked images list for each user
 
 
 ## Group Members and Work Breakdown
